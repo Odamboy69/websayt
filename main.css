@@ -1,3 +1,7 @@
+body{
+    background-color:black ;
+    color: white;
+}
 .img-rounded {
     text-align: center;
     border-radius: 50%;
@@ -8,6 +12,12 @@
 
 }
 
+.about {
+   background-color: grey;
+     text-align: top;
+    align-items: top;
+    padding: 60px;
+}
 
 .a1 {}
 
