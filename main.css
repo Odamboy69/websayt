@@ -1,4 +1,17 @@
-.container{
+.img-rounded {
+    text-align: center;
     border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    margin-left: 1144px;
+}
+
+
+.a1 {
+
+}
+
+.container{
+    text-align: top;
     
 }
